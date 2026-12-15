@@ -43,5 +43,5 @@ Repositories for these projects are not public yet. They will be linked here as 
 
 ## Contact
 
-- LinkedIn: [Ferhat Şimşek](https://www.linkedin.com/in/ferhat-%C5%9Fim%C5%9Fek-34a9b6331/)
+- LinkedIn: [Ferhat Şimşek](https://www.linkedin.com/in/ferhattssimsek)
 - Email: [ferhattssimsek@gmail.com](mailto:ferhattssimsek@gmail.com)
