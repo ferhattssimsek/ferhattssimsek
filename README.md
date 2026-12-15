@@ -26,13 +26,13 @@ I work on embedded systems, hardware-software integration, and Edge AI. Most of 
 
 ## Projects
 
-Repositories for these projects are not public yet. They will be linked here as they are published.
+The graduation project repository is public and linked in the table. The other repositories will be linked here as they are published.
 
 | Project | Description | Status |
 | --- | --- | --- |
 | **RFID language-development device for children** | STM32-based device that uses RFID cards to support early language development. | In progress |
-| **Edge AI retail shelf monitoring** | On-device shelf monitoring on Raspberry Pi 5 with the AI HAT+. Graduation project. | In progress |
-| **ML-based earthquake risk prediction** | Risk prediction with XGBoost and GeoPandas, presented through a Streamlit interface. | TÜBİTAK 2209-A application |
+| **[Edge AI retail shelf monitoring](https://github.com/ferhattssimsek/edge-ai-retail-shelf-monitoring)** | On-device shelf monitoring on Raspberry Pi 5 with the AI HAT+. Graduation project. | In progress, TÜBİTAK 2209-A application |
+| **ML-based earthquake risk prediction** | Risk prediction with XGBoost and GeoPandas, presented through a Streamlit interface. | Discontinued |
 | **STM32F407 servo control** | Servo control over UART using JSON messages, with a Flask web dashboard. | Completed |
 | **Arduino Nano telemetry system** | Telemetry from an Arduino Nano visualized in a browser dashboard over Web Serial. | Completed |
 
